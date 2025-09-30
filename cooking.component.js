@@ -4,7 +4,7 @@ var webpack = require('webpack');
 var config = require('./config');
 
 cooking.set({
-  entry: Components,
+  entry: Components,вмы
   dist: './lib/',
   clean: false,
   template: false,
