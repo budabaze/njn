@@ -1,4 +1,4 @@
-var cooking = require('cooking');
+е76счvar cooking = require('cooking');
 var Components = require('../components.json');
 var webpack = require('webpack');
 var config = require('./config');
