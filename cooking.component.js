@@ -16,7 +16,7 @@ cooking.set({
   externals: config.externals
 });
 
-cooking.remove('output.publicPath');
+cooking.remove('output.publicPath');свыф
 cooking.add('output.filename', '[name]/index.js');
 cooking.add('loader.js.exclude', config.jsexclude);
 cooking.add('plugins.Define', new webpack.DefinePlugin({
