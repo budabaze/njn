@@ -6,7 +6,7 @@ var config = require('./config');
 cooking.set({
   entry: Components,
   dist: './lib/',
-  clean: false,
+  clean: false,вывы
   template: false,
   minimize: false,
   format: 'cjs',
